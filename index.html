@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maktab Yangiliklari Portali</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <i class="fas fa-school"></i>
+                    <h1>Maktab Yangiliklari Portali</h1>
+                </div>
+                <div class="date-time">
+                    <span id="currentDate"></span>
+                    <span id="currentTime"></span>
+                </div>
+            </div>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#" class="active"><i class="fas fa-home"></i> Bosh Sahifa</a></li>
+                    <li><a href="#news"><i class="fas fa-newspaper"></i> Yangiliklar</a></li>
+                    <li><a href="#event"><i class="fas fa-calendar-alt"></i> Tadbirlar</a></li>
+                    <li><a href="#last"><i class="fas fa-trophy"></i> Yutuqlar</a></li>
+                    <li><a href="#foto"><i class="fas fa-images"></i> Fotogalereya</a></li>
+                    <li><a href="#contact"><i class="fas fa-phone-alt"></i> Bog'lanish</a></li>
+                </ul>
+                <div class="search-box">
+                    <input type="text" placeholder="Yangiliklarni qidirish...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2 id="news">Maktabimizning So'nggi Yangiliklari</h2>
+                <p>Eng muhim voqealar, tadbirlar va e'lonlar bir joyda</p>
+                <a href="#latest-news" class="btn-primary">Yangiliklarni Ko'rish <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Breaking News -->
+        <section class="breaking-news">
+            <div class="breaking-label">
+                <i class="fas fa-bullhorn"></i>
+                <span>Dolzarb Yangilik:</span>
+            </div>
+            <div class="breaking-content">
+                <marquee behavior="scroll" direction="left" onmouseover="this.stop()" onmouseout="this.start()">
+                    📢 Matematika olimpiadasida 10-sinf o'quvchisi Ali Aliyev viloyat darajasida 1-o'rinni qo'lga kiritdi! Tabriklar! 🎉
+                </marquee>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <!-- Left Column - Main News -->
+            <div class="main-content">
+                <section class="latest-news" id="latest-news">
+                    <div class="section-header">
+                        <h2><i class="fas fa-fire"></i> So'nggi Yangiliklar</h2>
+                        <a href="#" class="view-all">Hammasini Ko'rish <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="news-grid" id="newsGrid">
+                        <!-- News articles will be loaded here by JavaScript -->
+                    </div>
+                </section>
+
+                <!-- Events Section -->
+                <section class="events-section">
+                    <div class="section-header">
+                        <h2 id="event"><i class="fas fa-calendar-star"></i> Yaqin Tadbirlar</h2>
+                    </div>
+                    <div class="events-list" id="eventsList">
+                        <!-- Events will be loaded here by JavaScript -->
+                    </div>
+                </section>
+            </div>
+
+            <!-- Right Column - Sidebar -->
+            <aside class="sidebar">
+                <!-- Weather Widget -->
+                <div class="widget weather-widget">
+                    <div class="widget-header">
+                        <i class="fas fa-cloud-sun"></i>
+                        <h3>Ob-havo</h3>
+                    </div>
+                    <div class="weather-info">
+                        <div class="temp">+24°C</div>
+                        <div class="condition">Quyoshli</div>
+                        <div class="details">
+                            <span><i class="fas fa-wind"></i> Shamol: 5 km/soat</span>
+                            <span><i class="fas fa-tint"></i> Namlik: 45%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo Gallery -->
+                <div class="widget photo-gallery">
+                    <div class="widget-header">
+                        <i class="fas fa-camera"></i>
+                        <h3 id="foto">Fotogalereya</h3>
+                    </div>
+                    <div class="gallery-grid">
+                        <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                        <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                        <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                        <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1523580494863-6f3031224c94?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                    </div>
+                </div>
+
+                <!-- Important Announcements -->
+                <div class="widget announcements">
+                    <div class="widget-header">
+                        <i class="fas fa-bell"></i>
+                        <h3>Muhim E'lonlar</h3>
+                    </div>
+                    <div class="announcement-list">
+                        <div class="announcement-item">
+                            <div class="announcement-date">20.01.2026</div>
+                            <p>4-chorak imtixonlari boshlanishi</p>
+                        </div>
+                        <div class="announcement-item">
+                            <div class="announcement-date">18.01.2026</div>
+                            <p>"Zamonaviy ta'lim" konferensiyasi</p>
+                        </div>
+                        <div class="announcement-item">
+                            <div class="announcement-date">15.01.2026</div>
+                            <p>Maktab to'garaklarining qayta ro'yxatdan o'tishi</p>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+
+        <!-- Achievements Section -->
+        <section class="achievements">
+            <div class="section-header">
+                <h2 id="last"><i class="fas fa-trophy"></i> So'nggi Yutuqlar</h2>
+            </div>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon" style="background: #4f46e5;">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>Matematika Olimpiadasi</h3>
+                    <p>Viloyat bosqichi - 1-o'rin</p>
+                    <span class="achievement-date">19.01.2024</span>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon" style="background: #10b981;">
+                        <i class="fas fa-basketball-ball"></i>
+                    </div>
+                    <h3>Voleybol Turniri</h3>
+                    <p>Shahar chempionati - 2-o'rin</p>
+                    <span class="achievement-date">15.01.2024</span>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon" style="background: #f59e0b;">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h3>"Yosh Ijodkorlar"</h3>
+                    <p>Respublika ko'rik tanlovi - 3-o'rin</p>
+                    <span class="achievement-date">12.01.2024</span>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon" style="background: #ef4444;">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Rasm Ko'rik Tanlovi</h3>
+                    <p>Mintaqaviy bosqich - 1-o'rin</p>
+                    <span class="achievement-date">10.01.2024</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 id="contact"><i class="fas fa-school"></i> Maktabimiz</h3>
+                    <p>O'zbekiston Respublikasi<br>Xorazm viloyati<br>20-sonli IDUM maktab</p>
+                </div>
+                <div class="footer-section">
+                    <h3><i class="fas fa-phone"></i> Bog'lanish</h3>
+                    <p><i class="fas fa-phone-alt"></i> +998 99 123 45 67</p>
+                    <p><i class="fas fa-envelope"></i> info@maktab1.uz</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Xiva sh., Alisher Navoiy ko'chasi, 45</p>
+                </div>
+                <div class="footer-section">
+                    <h3><i class="fas fa-users"></i> Ijtimoiy Tarmoqlar</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <p class="subscribe-text">Yangiliklardan xabardor bo'ling</p>
+                    <div class="subscribe-form">
+                        <input type="email" placeholder="Email manzilingiz">
+                        <button>Obuna bo'lish</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Maktab Yangiliklari Portali. Barcha huquqlar himoyalangan.</p>
+                <p>Veb-sayt: <strong>O'quvchi.uz</strong> jamoasi tomonidan yaratildi</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Admin Button (Floating) -->
+    <button class="admin-btn" onclick="openAdminPanel()">
+        <i class="fas fa-cog"></i> Admin
+    </button>
+
+    <!-- Admin Panel Modal -->
+    <div id="adminModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2><i class="fas fa-user-shield"></i> Admin Panel</h2>
+                <button class="close-modal" onclick="closeAdminPanel()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="admin-tabs">
+                    <button class="admin-tab active" onclick="openAdminTab('addNews')">Yangilik Qo'shish</button>
+                    <button class="admin-tab" onclick="openAdminTab('manageNews')">Yangiliklarni Boshqarish</button>
+                </div>
+                
+                <div id="addNews" class="admin-tab-content active">
+                    <form id="newsForm" onsubmit="addNews(event)">
+                        <div class="form-group">
+                            <label for="newsTitle">Sarlavha:</label>
+                            <input type="text" id="newsTitle" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="newsCategory">Kategoriya:</label>
+                            <select id="newsCategory" required>
+                                <option value="general">Umumiy</option>
+                                <option value="events">Tadbirlar</option>
+                                <option value="achievements">Yutuqlar</option>
+                                <option value="announcements">E'lonlar</option>
+                                <option value="sports">Sport</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="newsImage">Rasm URL:</label>
+                            <input type="text" id="newsImage" placeholder="https://example.com/image.jpg">
+                        </div>
+                        <div class="form-group">
+                            <label for="newsContent">Matn:</label>
+                            <textarea id="newsContent" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Yangilikni Joylash</button>
+                    </form>
+                </div>
+                
+                <div id="manageNews" class="admin-tab-content">
+                    <div class="news-list-admin" id="adminNewsList">
+                        <!-- News items for management will appear here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
